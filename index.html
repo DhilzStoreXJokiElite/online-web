@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>乂Dhilzzz` Online Store</title>
+<style>
+:root{--bg:#080808;--panel:#11110f;--gold:#d6b875;--gold2:#f2dfad;--muted:#a7a092;--line:rgba(214,184,117,.22);--white:#f7f3e9}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -18%,#6b5123 0,rgba(54,39,14,.42) 23%,transparent 56%),radial-gradient(ellipse at 100% 35%,#292013 0,transparent 38%),#070706;color:var(--white);font-family:Inter,Arial,sans-serif;min-height:100vh}
+header{padding:34px 18px 25px;text-align:center;border-bottom:1px solid rgba(225,193,120,.38);background:linear-gradient(180deg,rgba(46,35,16,.45),rgba(8,8,7,.08))}
+.brand{font-size:10px;letter-spacing:5px;color:#e4c77f;font-weight:800;text-shadow:0 0 18px rgba(226,190,104,.35)}.logo{font-size:clamp(26px,7vw,40px);font-weight:900;letter-spacing:-1.6px;margin:14px 0 8px;background:linear-gradient(100deg,#9c7735 0%,#fff0bd 35%,#cba75c 62%,#fff1c4 85%,#9c7735 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(214,184,117,.22))}.tag{font-size:9px;letter-spacing:4px;color:#c7b17c}
+main{max-width:850px;margin:auto;padding:25px 15px 45px}.eyebrow{color:#d8bb76;font-size:10px;letter-spacing:3px;margin:8px 0}.section-title{font-size:23px;margin:0 0 18px;color:#f4e6c2}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.tile,.panel{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(43,34,19,.98),rgba(17,15,11,.98) 58%,rgba(10,10,9,.99));border:1px solid rgba(218,184,108,.42);border-radius:18px;padding:19px;box-shadow:inset 0 1px 0 rgba(255,239,190,.11),0 12px 28px rgba(0,0,0,.28)}.tile:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 15%,rgba(255,225,160,.055) 48%,transparent 75%);pointer-events:none}.tile{cursor:pointer;transition:transform .22s,border-color .22s,box-shadow .22s;min-height:118px;display:flex;flex-direction:column;justify-content:center}.tile:active{transform:scale(.975)}.tile:hover{border-color:#f0d38d;box-shadow:0 0 25px rgba(211,174,93,.18),inset 0 1px 0 rgba(255,239,190,.15)}.tile b{display:block;font-size:14px;margin:7px 0;color:#f5e7c4;position:relative}.tile small{color:#b8aa8d;font-size:11px;position:relative}.tile .emoji{font-size:25px;line-height:1.2;filter:drop-shadow(0 2px 8px rgba(225,190,105,.35));position:relative}
+button,.btn{border:1px solid var(--gold);background:linear-gradient(120deg,#b89550,#e5d09a);color:#17130b;padding:12px 16px;border-radius:10px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}.btn.secondary,button.secondary{background:transparent;color:var(--gold)}.back{margin-bottom:15px}
+.hidden{display:none!important}.packages{display:grid;gap:9px}.pkg{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;background:#14130f;color:var(--white);border:1px solid var(--line);padding:14px;border-radius:12px}.pkg span:last-child{color:var(--gold2);font-weight:800}.pkg.selected{border-color:var(--gold);background:#282216}
+label{display:block;font-size:12px;color:var(--muted);margin:14px 0 7px}input,select{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line);background:#090909;color:var(--white);outline:none}input:focus,select:focus{border-color:var(--gold)}
+.notice{font-size:12px;color:var(--muted);line-height:1.7}.steps{padding-left:19px;color:#d5cebd;font-size:12px;line-height:1.9}.price{color:var(--gold2);font-weight:800}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.row>*{flex:1}.footer{text-align:center;padding:22px;color:var(--muted);font-size:11px}.footer a{color:var(--gold);text-decoration:none}
+hr{border:0;border-top:1px solid var(--line);margin:18px 0}.ordertext{white-space:pre-wrap;background:#080808;border:1px solid var(--line);padding:13px;border-radius:10px;font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.overlay{position:fixed;inset:0;background:#000d;display:grid;place-items:center;padding:20px;z-index:5}.modal{max-width:360px;background:#17150f;border:1px solid var(--gold);border-radius:16px;padding:23px;text-align:center;box-shadow:0 20px 70px #000}.modal h3{color:var(--gold2);margin-top:0}
+</style>
+</head>
+<body>
+<header><div class="brand">DHILZSTOREXJOKIEELITE</div><div class="logo">乂Dhilzzz` Online Store</div><div class="tag">EXCLUSIVE • PREMIUM • DIGITAL</div></header>
+<main>
+<section id="home">
+ <div class="eyebrow">WELCOME TO THE STORE</div><h1 class="section-title">Pilih Katalog</h1>
+ <div class="grid">
+  <div class="tile" onclick="openCatalog('ff')"><span class="emoji">💎</span><b>Free Fire Top Up</b><small>Diamond & paket</small></div>
+  <div class="tile" onclick="openCatalog('ml')"><span class="emoji">💎</span><b>Mobile Legends</b><small>Diamond & paket</small></div>
+  <div class="tile" onclick="openCatalog('joki')"><span class="emoji">🎮</span><b>Joki Free Fire</b><small>CS Rank & BR Rank</small></div>
+  <div class="tile" onclick="openCatalog('kontak')"><span class="emoji">👤</span><b>Joki Kontak</b><small>Pilih masa aktif</small></div>
+  <div class="tile" onclick="openCatalog('apk')"><span class="emoji">📱</span><b>APK Bug</b><small>X-Miyabi Project • Role & harga</small></div>
+ </div>
+</section>
+<section id="catalog" class="hidden">
+ <button class="secondary back" onclick="goHome()">← Kembali ke Katalog</button>
+ <div class="eyebrow">STORE CATALOG</div><h2 id="catTitle" class="section-title"></h2>
+ <div id="packageList" class="packages"></div>
+ <div id="checkout" class="panel hidden" style="margin-top:18px">
+  <div class="eyebrow">DETAIL PEMESANAN</div><h3 id="selectedName"></h3><div class="price" id="selectedPrice"></div>
+  <form id="orderForm">
+   <label for="customerName">Nama Lengkap</label><input id="customerName" required placeholder="Masukkan nama lengkap">
+   <div id="extraFields"></div>
+   <label for="payment">Pembayaran</label><select id="payment" required><option value="">Pilih metode pembayaran</option><option>GoPay</option><option>OVO</option><option>DANA</option><option>QRIS (Hubungi Admin)</option></select>
+   <div class="row"><button type="submit">Buat Pesanan</button></div>
+  </form>
+ </div>
+</section>
+<section id="confirmation" class="hidden">
+ <button class="secondary back" onclick="goHome()">← Kembali ke Katalog</button>
+ <div class="eyebrow">ORDER CONFIRMATION</div><h2 class="section-title">Data Pesanan</h2>
+ <div class="panel">
+  <p class="notice"><b style="color:var(--gold2)">Tutorial Pesanan</b></p>
+  <ol class="steps"><li>Salin kode pesanan di bawah.</li><li>Tekan tombol Salin dan Kirim.</li><li>Di halaman DM admin, tempelkan teks pesanan.</li><li>Tunggu pesanan dikonfirmasi staf.</li><li>Selesaikan pembayaran sesuai arahan admin.</li></ol>
+  <hr><div id="orderOutput" class="ordertext"></div>
+  <p class="notice">Pembayaran diproses melalui konfirmasi admin. QRIS tersedia dengan menghubungi admin.</p>
+  <div class="row"><button onclick="copyAndSend()">Salin dan Kirim</button><button class="secondary" onclick="goHome()">Kembali</button></div>
+ </div>
+</section>
+</main>
+<div class="footer"><a href="https://t.me/DhilzStoreXJokiElite" target="_blank" rel="noopener">✈ Telegram Admin</a></div>
+<div id="reminder" class="overlay hidden"><div class="modal"><h3>⚠ PERHATIAN!</h3><p class="notice">Jangan lupa baca tutorial pesanan sebelum melanjutkan.</p></div></div>
+<script>
+const ADMIN='https://t.me/DhilzStoreXJokiElite';
+const catalogs={
+ ff:{title:'Free Fire Top Up',items:[['100 Diamond','Rp15.000'],['120 Diamond','Rp17.000'],['130 Diamond','Rp19.000'],['140 Diamond','Rp20.000'],['200 Diamond','Rp31.000'],['300 Diamond','Rp41.500'],['355 Diamond','Rp51.500'],['425 Diamond','Rp52.500'],['500 Diamond','Rp67.000'],['635 Diamond','Rp79.000'],['720 Diamond','Rp90.000'],['860 Diamond','Rp103.000'],['930 Diamond','Rp115.000'],['1000 Diamond','Rp126.000'],['1450 Diamond','Rp173.000'],['2000 Diamond','Rp241.000'],['2355 Diamond','Rp292.000'],['2720 Diamond','Rp323.000'],['3640 Diamond','Rp432.000']],fields:['ID Game','Nickname']},
+ ml:{title:'Mobile Legends',items:[['Paket 86 Diamond','Hubungi Admin'],['Paket 172 Diamond','Hubungi Admin'],['Paket 257 Diamond','Hubungi Admin'],['Paket 344 Diamond','Hubungi Admin'],['Paket 514 Diamond','Hubungi Admin']],fields:['User ID','Zone ID','Nickname']},
+ joki:{title:'Joki Free Fire',items:[['CS Rank — Bronze/Silver','Rp1.000 / bintang'],['CS Rank — Gold','Rp2.000 / bintang'],['CS Rank — Platinum','Rp3.000 / bintang'],['CS Rank — Diamond','Rp4.000 / bintang'],['CS Rank — Heroic','Rp6.000 / bintang'],['BR Rank — Bronze I–III','Rp1.000 / tier'],['BR Rank — Silver I–III','Rp2.500 / tier'],['BR Rank — Gold I–IV','Rp5.000 / tier'],['BR Rank — Platinum I–V','Rp10.000 / tier'],['BR Rank — Diamond I–V','Rp15.000 / tier'],['BR Rank — Heroic','Rp20.000']],fields:['ID Game','Nickname','Detail rank']},
+ kontak:{title:'Joki Kontak',items:[['1 Minggu','Rp2.000'],['3 Minggu','Rp6.000'],['5 Minggu','Rp10.000'],['Permanen','Rp15.000']],fields:[]},
+ apk:{title:'X-Miyabi Project — Role & Harga',items:[['MEMBER — 30 Hari','Rp10.000'],['MEMBER — 100 Hari','Rp15.000'],['MEMBER — Permanen','Rp20.000'],['RESELLER — 365 Hari','Rp25.000'],['RESELLER — Permanen','Rp30.000'],['VIP — 365 Hari','Rp35.000'],['VIP — Permanen','Rp40.000'],['OWNER — Permanen','Rp45.000'],['HELPER — Permanen','Rp50.000'],['ADMIN — Permanen','Rp60.000'],['PT — Permanen','Rp70.000'],['FOUNDER — Permanen','Rp90.000'],['TK — Full Unlock','Rp120.000']],fields:[]}
+};
+let current='',chosen=null;
+function show(id){['home','catalog','confirmation'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));}
+function goHome(){show('home');}
+function openCatalog(key){current=key;chosen=null;const c=catalogs[key];document.getElementById('catTitle').textContent=c.title;document.getElementById('checkout').classList.add('hidden');const list=document.getElementById('packageList');list.innerHTML='';c.items.forEach((item,i)=>{const b=document.createElement('button');b.className='pkg';b.innerHTML='<span></span><span></span>';b.children[0].textContent=item[0];b.children[1].textContent=item[1];b.onclick=()=>selectPackage(i,b);list.appendChild(b)});show('catalog');}
+function selectPackage(i,button){chosen=catalogs[current].items[i];document.querySelectorAll('.pkg').forEach(x=>x.classList.remove('selected'));button.classList.add('selected');document.getElementById('selectedName').textContent=chosen[0];document.getElementById('selectedPrice').textContent=chosen[1];const extra=document.getElementById('extraFields');extra.innerHTML='';catalogs[current].fields.forEach((f,n)=>{const label=document.createElement('label');label.textContent=f;const input=document.createElement('input');input.required=true;input.id='extra'+n;input.placeholder='Masukkan '+f;extra.append(label,input)});document.getElementById('checkout').classList.remove('hidden');document.getElementById('checkout').scrollIntoView({behavior:'smooth',block:'start'});}
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();if(!chosen)return;const name=document.getElementById('customerName').value.trim();const payment=document.getElementById('payment').value;const extras=catalogs[current].fields.map((f,i)=>f+': '+document.getElementById('extra'+i).value).join('\n');const order='PESANAN BARU — 乂Dhilzzz` Online Store\nKatalog: '+catalogs[current].title+'\nPaket/Role: '+chosen[0]+'\nHarga: '+chosen[1]+'\nNama Lengkap: '+name+(extras?'\n'+extras:'')+'\nPembayaran: '+payment+'\nStatus: Menunggu konfirmasi admin';document.getElementById('orderOutput').textContent=order;show('confirmation');const r=document.getElementById('reminder');r.classList.remove('hidden');setTimeout(()=>r.classList.add('hidden'),5000);});
+function copyAndSend(){const text=document.getElementById('orderOutput').textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>window.open(ADMIN,'_blank')).catch(()=>{window.open(ADMIN,'_blank')});}else{const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();window.open(ADMIN,'_blank');}}
+</script>
+</body>
+</html>
